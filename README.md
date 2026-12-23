@@ -20,12 +20,15 @@ Available for freelance projects and consulting engagements.
 **Case studies**
 
 *Predictive modeling*
+- [subscription-churn-nba-case-study](https://github.com/martinterzano/subscription-churn-nba-case-study) — Churn risk, customer value, and Next Best Action for B2B SaaS. Runnable on synthetic data, with tests, a control group, and Claude agents that propose actions for approval.
 - [pltv-case-study](https://github.com/martinterzano/pltv-case-study) — LightGBM Tweedie for 24-month individual premium forecasting on a ~2M insurance portfolio (end-to-end on GCP, in production).
 - [lapse-prediction-case-study](https://github.com/martinterzano/lapse-prediction-case-study) — Weekly early-lapse classifier with SHAP-driven retention playbooks, benchmarked against Vertex AI AutoML (in production).
-- [churn-donors-case-study](https://github.com/martinterzano/churn-donors-case-study) — Monthly donor churn with walk-forward CV across 13 quarterly folds and a four-segment retention playbook.
+- [churn-donors-case-study](https://github.com/martinterzano/churn-donors-case-study) — Monthly donor churn with walk-forward CV across 13 quarterly folds and a four-segment retention playbook (in production).
 - [propensity-case-study](https://github.com/martinterzano/propensity-case-study) — Donor propensity model recommended *against* production because the lift did not justify the campaign cost (companion to the churn case above).
 
 *LLM & agentic systems*
+- [regulatory-rag-case-study](https://github.com/martinterzano/regulatory-rag-case-study) — Two retrieval systems over regulatory texts, with hybrid search and citations checked by code.
+- [agent-systems-case-study](https://github.com/martinterzano/agent-systems-case-study) — Shared blackboard for agent teams, a recurring site auditor, a daily planning assistant, and a document extraction design.
 - [content-pipeline-case-study](https://github.com/martinterzano/content-pipeline-case-study) — Seven-agent content pipeline with Anthropic SDK, deterministic + LLM style enforcement, and feedback loop without retraining.
 - [llm-reengagement-case-study](https://github.com/martinterzano/llm-reengagement-case-study) — K-means segmentation × Gemini campaign feature extraction, validated with Cohen's Kappa as a prompt-engineering loss function.
 
