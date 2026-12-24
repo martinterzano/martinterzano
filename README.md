@@ -24,7 +24,7 @@ Available for freelance projects and consulting engagements.
 - [pltv-case-study](https://github.com/martinterzano/pltv-case-study) — LightGBM Tweedie for 24-month individual premium forecasting on a ~2M insurance portfolio (end-to-end on GCP, in production).
 - [lapse-prediction-case-study](https://github.com/martinterzano/lapse-prediction-case-study) — Weekly early-lapse classifier with SHAP-driven retention playbooks, benchmarked against Vertex AI AutoML (in production).
 - [churn-donors-case-study](https://github.com/martinterzano/churn-donors-case-study) — Monthly donor churn with walk-forward CV across 13 quarterly folds and a four-segment retention playbook (in production).
-- [propensity-case-study](https://github.com/martinterzano/propensity-case-study) — Donor propensity model recommended *against* production because the lift did not justify the campaign cost (companion to the churn case above).
+- [propensity-case-study](https://github.com/martinterzano/propensity-case-study) — Donor propensity model: version 1 recommended against production because the lift did not justify the campaign cost; version 2, on enriched data, in production (companion to the churn case above).
 
 *LLM & agentic systems*
 - [regulatory-rag-case-study](https://github.com/martinterzano/regulatory-rag-case-study) — Two retrieval systems over regulatory texts, with hybrid search and citations checked by code.
